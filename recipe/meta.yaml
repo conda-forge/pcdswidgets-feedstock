@@ -1,5 +1,5 @@
 {% set name = "pcdswidgets" %}
-{% set version = "2.9.0" %}
+{% set version = "2.10.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pcdswidgets/pcdswidgets-{{ version }}.tar.gz
-  sha256: 0ecf774bc3858fd951980fdf1a0434a63b157e0d1ac0b64fdfc16e62251f9d77
+  sha256: 7f3ead2941871f36c2edc32218fb6897fa250530b35ee5b4846686630149f0c9
 
 build:
   number: 0
